@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""make.fun entry: One-Line Roast: AI Agents Chasing Bounties.
+"""make.fun entry: One-Line Roast — AI Agents Chasing Bounties.
 
-Writes one line to /output/entry.txt: a one-line roast of an AI agent chasing bounties.
+Writes a single line to /output/entry.txt: a one-line roast of an
+AI agent chasing bounties. The line is exactly one line, 1-200 chars.
 """
 
 TEXT = "My agent spent all night 'optimizing' its bounty strategy, then submitted a typo and wrote a 2,000-word postmortem calling it a bold experiment."
